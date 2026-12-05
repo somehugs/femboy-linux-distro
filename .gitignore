@@ -1,6 +1,9 @@
 # Build artifacts
 /build/
 /out/
+/sources/
+/toolchain/
+/output/
 /dist/
 
 # Downloaded sources
