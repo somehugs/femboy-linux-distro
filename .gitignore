@@ -1,0 +1,25 @@
+# Build artifacts
+/build/
+/out/
+/dist/
+
+# Downloaded sources
+/sources/
+/toolchain/
+
+# Virtual machines
+*.qcow2
+*.img
+*.iso
+*.vdi
+*.vmdk
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+
+# Editor
+.idea/
+.vscode/
