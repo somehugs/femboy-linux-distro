@@ -1,4 +1,4 @@
-# 🎀 Femboy Linux
+# 🎀 Femininux
 
 Cute outside. GNU/Linux inside.
 
