@@ -2,6 +2,16 @@
 /build/
 /out/
 /dist/
+sources/
+output/rootfs/
+output/*.cpio.gz
+output/*.img
+output/*.iso
+
+*.o
+*.a
+*.so
+*.tmp
 
 # Downloaded sources
 /sources/
@@ -23,3 +33,13 @@
 # Editor
 .idea/
 .vscode/
+
+
+
+
+
+
+
+
+
+
